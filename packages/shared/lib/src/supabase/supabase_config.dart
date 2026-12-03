@@ -26,8 +26,12 @@ class SupabaseConfig {
   /// Used by the vendor app to initialize Supabase.
   /// The user app initializes Supabase in its own main.dart using --dart-define.
   static Future<void> initialize() async {
+    // Newer supabase_flutter deprecates `anonKey` in favour of `publishableKey`. Both apps
+    // still pass `anonKey` themselves (locked at 2.9.1 and 2.10.1), so this stays until
+    // they are all moved together.
     await Supabase.initialize(
       url: url,
+      // ignore: deprecated_member_use
       anonKey: anonKey,
     );
   }
