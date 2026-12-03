@@ -19,8 +19,13 @@ jobs:
           flutter-version: '3.x'
           channel: stable
 
+      # Melos 7 and later no longer read melos.yaml, so this stays on the 6.x line.
+      # Melos 6 also needs a copy installed next to melos.yaml (the root pubspec.yaml).
       - name: Install Melos
-        run: dart pub global activate melos
+        run: dart pub global activate melos '>=6.0.0 <7.0.0'
+
+      - name: Install the workspace's own Melos
+        run: dart pub get
 
       - name: Bootstrap (pub get all)
         run: melos bootstrap
