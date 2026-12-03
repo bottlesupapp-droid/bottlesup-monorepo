@@ -15,6 +15,8 @@ Bundle IDs: iOS `com.btlup.pop`, Android `com.bottlesup.user`. Apple team `4T453
 - **Profile:** Followers; Highlights (Recaps, Members, Toronto, New); the posts grid and its four views (posts, reels, reposts, tagged); share your profile. Not drawn: a bio line, the sun (light/dark) button, the picture in the tab bar.
 - **Decisions this needs from the user (saved, nothing waits):** the Profile tab's picture and a bio need a column (`profiles` has no bio); the light/dark switch waits on question 1 of `docs/USER_REDESIGN.md` (about 100 colours still written inside screens); Tonight and Under $30 could be built for real from the events (no database change) if the user wants them first.
 
+**3 Dec 2026: the user's "BottlesUp User App Handoff" (5 phases, 20 features) was compared with what exists: `docs/USER_HANDOFF_GAP_ANALYSIS.md`.** Read it before planning any user-app feature work. Four decisions block it (which profile table, the three local redesign branches, the Apple age-assurance review, push); nothing was built.
+
 ## 0. Where it stands (checked against GitHub on 2 Nov; everything else is from the notes)
 
 - **Nothing in the customer app has ever run on a phone.** Every test used a pretend website.
